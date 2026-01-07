@@ -1,0 +1,18 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // Pergunta o nome
+        Console.WriteLine("Qual é o seu nome?");
+        string nome = Console.ReadLine();
+
+        // Pergunta a idade
+        Console.WriteLine("Quantos anos você tem?");
+        string idade = Console.ReadLine();
+
+        // Mostra o resultado final
+        Console.WriteLine($"Seja bem-vinda, {nome}! Você tem {idade} anos.");
+    }
+}
